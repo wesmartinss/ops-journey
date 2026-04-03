@@ -21,7 +21,7 @@ Aqui você encontrará implementações focadas em **containers, infraestrutura 
 | Projeto                     | Descrição                                                                                                           | Link                                                             |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
 | DevOps Jr Challenge (Hubii) | Projeto completo de DevOps com aplicação, containerização, Kubernetes, pipeline CI/CD e infraestrutura como código. | [🔗 Ver projeto](https://github.com/wesmartinss/hubii-challenge) |
-| Em andamento                | Em andamento                                                                                                        | [🔗 Ver projeto](#)                                              |
+| Uptime-monitor              | Em andamento                                                                                                        | [🔗 Ver projeto](#)                                              |
 
 ---
 
